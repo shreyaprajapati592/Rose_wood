@@ -1,0 +1,2036 @@
+@media screen and (max-width: 1920px) {}
+
+@media screen and (max-width: 1919px) {
+
+    /* Home Page  */
+    .hero-banner-section .container::after,
+    .hero-banner-section .container::before {
+        right: -3%;
+    }
+
+    .vision-main::after,
+    .vision-main::before,
+    .our-placement-main::before {
+        right: -5%;
+    }
+
+    .hero-banner-main::after,
+    .hero-banner-main::before {
+        left: -7%;
+    }
+
+    .vision-section .container::after {
+        left: -2%;
+    }
+
+    .our-placements-section .container::after {
+        width: 9%;
+        height: 20%;
+        top: -13%;
+        left: -5%;
+    }
+
+    .our-placements-section .container::before {
+        width: 10%;
+        height: 22%;
+        bottom: -18%;
+        left: -6%;
+    }
+
+    section.support-team-section {
+        padding-bottom: 385px;
+    }
+}
+
+@media screen and (max-width: 1800px) {
+
+    /* Home Page  */
+    .hero-banner-main::after,
+    .hero-banner-main::before {
+        left: -4%;
+    }
+
+    .hero-banner-section .container::after,
+    .hero-banner-section .container::before {
+        right: 0%;
+    }
+
+    .vision-main::after,
+    .vision-main::before,
+    .our-placement-main::before {
+        right: -3%;
+    }
+
+    .our-placements-section .container::after {
+        width: 8%;
+        height: 17%;
+        top: -13%;
+        left: -2%;
+    }
+
+    .our-placements-section .container::before {
+        width: 9%;
+        height: 19%;
+        bottom: -18%;
+        left: -3%;
+    }
+
+    .about-us-content {
+        width: 45%;
+    }
+
+    .our-client-small-img2 {
+        right: -45px;
+    }
+
+    h2,
+    .title-h2 {
+        font-size: 66px;
+    }
+
+    .kids-img {
+        margin-right: -45px;
+    }
+
+    .kids-school-main {
+        gap: 70px;
+    }
+
+    section.support-team-section {
+        padding-bottom: 350px;
+    }
+}
+
+@media screen and (max-width: 1700px) {
+
+    /* Home Page  */
+    .header-btm>ul {
+        gap: 16px;
+    }
+
+    h1,
+    .title-h1 {
+        font-size: 76px;
+    }
+
+    .hero-banner-section .container::before {
+        width: 8%;
+        height: 10%;
+        bottom: -9%;
+
+    }
+
+    .vision-content::after {
+        top: -32%;
+    }
+
+    .hero-banner-main::before {
+        width: 8%;
+        height: 21%;
+    }
+
+    .hero-title::before {
+        bottom: -25%;
+    }
+
+    .about-us-section,
+    section.mission-section {
+        padding: 200px 0px 120px;
+    }
+
+    .vision-section .container::after,
+    .vision-section .container::before {
+        left: 0%;
+    }
+
+    .foote-top {
+        gap: 110px;
+    }
+
+    .footer-link {
+        width: 27%;
+    }
+
+    h2,
+    .title-h2 {
+        font-size: 60px;
+        line-height: 80px;
+    }
+
+    section.support-team-section {
+        padding-bottom: 300px;
+    }
+
+    h4,
+    .title-h4 {
+        font-size: 36px;
+        line-height: 50px;
+    }
+
+    h5,
+    .title-h5 {
+        font-size: 28px;
+    }
+}
+
+@media screen and (max-width: 1600px) {
+
+    /* Home Page  */
+    .header-btm>ul {
+        gap: 10px;
+    }
+
+    .header-btm>ul>li>a {
+        padding: 8px 10px;
+    }
+
+    .hero-title {
+        width: 49%;
+    }
+
+    h1,
+    .title-h1 {
+        font-size: 72px;
+    }
+
+    .hero-banner-main::after {
+        top: 0;
+    }
+
+    .hero-banner-img-content {
+        width: 45%;
+    }
+
+    .hero-title::after,
+    .hero-title::before {
+        right: -10%;
+    }
+
+    .hero-img1 img {
+        border-radius: 85px 0px 0px 85px;
+    }
+
+    .hero-img2 img {
+        border-radius: 0px 90px 90px 0px;
+    }
+
+    h3,
+    .title-h3 {
+        font-size: 56px;
+    }
+
+    h4,
+    .title-h4 {
+        font-size: 36px;
+    }
+
+    .about-us-main {
+        gap: 90px;
+    }
+
+    .value-list ul li,
+    .equality-section p,
+    .country-section .about-us-main p,
+    .our-commitment-section .about-us-desc p {
+        font-size: 22px;
+    }
+
+    .vision-main {
+        gap: 56px;
+    }
+
+    .vision-content::after {
+        top: -25%;
+    }
+
+    .about-us-section,
+    section.mission-section {
+        padding: 190px 0px 120px;
+    }
+
+    .foote-top {
+        gap: 90px;
+    }
+
+    .footer-right {
+        gap: 59px;
+    }
+
+    .our-client-main::before {
+        height: 45%;
+    }
+
+    .our-client-main::after {
+        height: 45%;
+        left: -5%;
+    }
+
+    h5,
+    .title-h5 {
+        font-size: 24px;
+    }
+
+    .support-team-info h5 {
+        line-height: 30px;
+    }
+
+    .kids-school-content {
+        padding: 60px 0px;
+    }
+
+    h4,
+    .title-h4 {
+        font-size: 32px;
+        line-height: 45px;
+    }
+
+    section.support-team-section {
+        padding-bottom: 250px;
+    }
+
+}
+
+@media screen and (max-width: 1440px) {
+
+    /* Home Page  */
+    .container {
+        padding: 0px 45px;
+    }
+
+    .header-btm>ul {
+        gap: 5px;
+    }
+
+    .header-btm>ul>li>a {
+        font-size: 16px;
+    }
+
+    .hero-banner-main {
+        gap: 80px;
+    }
+
+    .hero-title {
+        width: 50%;
+        padding-top: 0px;
+    }
+
+    h1,
+    .title-h1 {
+        font-size: 66px;
+        line-height: 90px;
+    }
+
+    .hero-img1 img {
+        border-radius: 75px 0px 0px 75px;
+    }
+
+    .hero-img2 img {
+        border-radius: 0px 80px 80px 0px;
+    }
+
+    .hero-banner-section .container::after {
+        width: 6%;
+        height: 15%;
+        top: -10%;
+    }
+
+    .cmn-gap,
+    .school-info {
+        gap: 30px;
+    }
+
+    .value-list ul {
+        gap: 20px;
+    }
+
+    .pad-both,
+    .testimonials-hero-banner-section {
+        padding: 100px 0px;
+    }
+
+    h3,
+    .title-h3 {
+        font-size: 54px;
+    }
+
+    .about-us-main {
+        gap: 80px;
+    }
+
+    .img-box1 {
+        gap: 30px;
+    }
+
+    .about-us-img-content {
+        gap: 20px;
+    }
+
+    section.our-value-section,
+    .country-section {
+        padding: 100px 0px 200px;
+    }
+
+    .vision-content::after {
+        top: -15%;
+    }
+
+    .vision-content::before {
+        bottom: -25%;
+        left: 0;
+    }
+
+    .about-us-section,
+    section.mission-section {
+        padding: 180px 0px 100px;
+    }
+
+    p {
+        font-size: 18px;
+        line-height: 28px;
+    }
+
+    .our-commitment-section .our-value-img-content {
+        padding-top: 25%;
+    }
+
+    section.footer-section {
+        padding: 100px 0px 24px;
+    }
+
+    .mission-img-content {
+        gap: 70px;
+    }
+
+    .mission-img:nth-child(1) img {
+        border-radius: 85px 30px;
+    }
+
+    .mission-img:nth-child(2) img {
+        border-radius: 30px 85px;
+    }
+
+    h6,
+    .title-h6 {
+        font-size: 22px;
+    }
+
+    .our-client-small-img1,
+    .our-client-small-img2 {
+        width: 100px;
+        height: 100px;
+        padding: 20px;
+    }
+
+    h2,
+    .title-h2 {
+        font-size: 54px;
+        line-height: 70px;
+    }
+
+    section.north-school {
+        padding: 200px 0px 100px;
+    }
+
+    .north-school-main {
+        gap: 50px;
+    }
+
+    section.our-team-section {
+        padding: 160px 0px 130px;
+    }
+
+    .our-team-main {
+        gap: 50px;
+    }
+
+    .team-card {
+        padding: 25px;
+    }
+
+    .support-team-card {
+        padding: 22px;
+    }
+
+    .support-team-top {
+        column-gap: 30px;
+        row-gap: 40px;
+    }
+
+    .kids-school-main {
+        gap: 50px;
+    }
+
+    .kids-school-content {
+        padding: 50px 0px;
+        width: 49%;
+        gap: 20px;
+    }
+
+    section.support-team-section {
+        padding-bottom: 220px;
+    }
+}
+
+@media screen and (max-width: 1300px) {
+
+    /* Home Page  */
+    .header-btm>ul>li>a {
+        padding: 6px 8px;
+    }
+
+    .header-btm>ul {
+        gap: 0px;
+    }
+
+    .header-main {
+        gap: 12px;
+        padding: 18px 0px 14px;
+    }
+
+    h1,
+    .title-h1 {
+        font-size: 60px;
+        line-height: 80px;
+    }
+
+    .hero-banner-main::after {
+        top: -6%;
+    }
+
+    .hero-banner-main {
+        gap: 60px;
+    }
+
+    .hero-banner-img-content {
+        width: 47%;
+        gap: 10px;
+    }
+
+    .hero-title::after,
+    .hero-title::before {
+        right: -5%;
+    }
+
+    .hero-banner-section::after,
+    .testimonials-hero-banner-section::after,
+    .vision-section::before {
+        height: 80px;
+    }
+
+    .about-us-section,
+    section.mission-section {
+        padding: 170px 0px 90px;
+    }
+
+    .img-box1 {
+        gap: 20px;
+    }
+
+    .our-value-img-content {
+        width: 45%;
+    }
+
+    section.our-value-section,
+    .country-section {
+        padding: 90px 0px 180px;
+    }
+
+    .pad-both {
+        padding: 90px 0px;
+    }
+
+    .vision-section::after {
+        height: 80px;
+        top: -10%;
+    }
+
+    .vision-section .container::after {
+        left: 5%;
+    }
+
+    .vision-main::after {
+        top: -12%;
+        right: 0;
+    }
+
+    .vision-main {
+        gap: 45px;
+    }
+
+    .mission-img {
+        width: 50%;
+    }
+
+    .mission-img-content {
+        gap: 60px;
+    }
+
+    .our-placements-section::after {
+        height: 80px;
+        top: -8%;
+    }
+
+    .our-placements-section::before {
+        height: 80px;
+        bottom: -7%;
+    }
+
+    h3,
+    .title-h3 {
+        font-size: 46px;
+        line-height: 60px;
+    }
+
+    .our-placement-title h3 {
+        display: block;
+    }
+
+    .about-us-section,
+    section.mission-section {
+        padding: 160px 0px 90px;
+    }
+
+    .our-placement-title h3::after {
+        top: -50%;
+        width: 35px;
+        height: 39px;
+    }
+
+    .our-placement-main::after {
+        width: 4%;
+        height: 20%;
+        top: -11%;
+    }
+
+    .about-us-main {
+        gap: 60px;
+    }
+
+    .our-value-main {
+        gap: 50px;
+    }
+
+    .value-list ul li {
+        padding-left: 30px;
+    }
+
+    .about-us-content {
+        width: 50%;
+    }
+
+    .value-list ul li,
+    .equality-section p,
+    .country-section .about-us-main p,
+    .our-commitment-section .about-us-desc p {
+        font-size: 20px;
+    }
+
+    section.follow-us-section {
+        padding: 70px 0px;
+    }
+
+    .container {
+        padding: 0px 40px;
+    }
+
+    .foote-top {
+        gap: 70px;
+    }
+
+    .footer-right {
+        gap: 40px;
+    }
+
+    .contact-info {
+        gap: 20px
+    }
+
+    .footer-link ul>li>a,
+    .mail a,
+    .copyright-title p {
+        font-size: 17px;
+    }
+
+    .school-desc p,
+    .leadership-desc p {
+        font-size: 20px;
+    }
+
+    .school-card {
+        padding: 20px;
+    }
+
+    .our-client-small-img1,
+    .our-client-small-img2 {
+        width: 90px;
+        height: 90px;
+    }
+
+    .our-client-small-img2 {
+        right: -35px;
+    }
+
+    h2,
+    .title-h2 {
+        font-size: 50px;
+    }
+
+    .kids-img {
+        margin-right: -35px;
+    }
+
+    h4,
+    .title-h4 {
+        font-size: 28px;
+        line-height: 42px;
+    }
+
+    h5,
+    .title-h5 {
+        font-size: 22px;
+    }
+
+    .support-team-info h5 {
+        line-height: 20px;
+    }
+
+    .small-h6 {
+        font-size: 18px;
+    }
+
+    section.support-team-section {
+        padding-bottom: 190px;
+    }
+}
+
+@media screen and (max-width: 1200px) {
+
+    /* Home Page  */
+    .header-btm {
+        position: fixed;
+        top: 0;
+        right: 0;
+        flex-direction: column;
+        background: var(--secondary-maroon);
+        width: 100%;
+        height: 110vh;
+        padding: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 50px;
+        opacity: 0;
+        pointer-events: none;
+        z-index: 999;
+        transition: all 0.4s ease;
+        transform: translateX(-100%);
+    }
+
+    .header-btm.active {
+        opacity: 1;
+        pointer-events: auto;
+        display: flex;
+        overflow: auto;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 60px;
+        background: var(--secondary-maroon);
+        z-index: 2;
+        transform: translateX(-0);
+    }
+
+    .header-logo {
+        width: 30%;
+        position: relative;
+        z-index: 9;
+    }
+
+    .header-btm>ul {
+        gap: 15px;
+        flex-direction: column;
+        margin: 0px auto;
+        align-items: center;
+    }
+
+    .no-scroll .hamburger span:after {
+        transform: rotate(-45deg);
+        top: -1px;
+        background: var(--black);
+    }
+
+    .no-scroll .header-logo .color-logo {
+        display: none;
+    }
+
+    .no-scroll .hamburger-logo {
+        display: flex;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+
+    .hamburger span {
+        display: block;
+        height: 2px;
+        background-color: var(--primary-gold);
+        border-radius: 2px;
+        transition: 0.4s ease;
+    }
+
+    .no-scroll .hamburger span {
+        background-color: var(--primary-gold);
+    }
+
+    .search_otr {
+        display: flex;
+    }
+
+    .search-icon {
+        position: absolute;
+        top: 100%;
+        left: -25%;
+        width: 100%;
+        padding: 10px;
+        z-index: 999;
+    }
+
+    .search-icon form {
+        display: block;
+        width: 100%;
+        background: #fff;
+        max-height: 0;
+        overflow: hidden;
+        opacity: 0;
+        transition: all 0.4s ease;
+        border-radius: 140px;
+    }
+
+    .search-icon form.active {
+        max-height: 120px;
+        opacity: 1;
+    }
+
+    .search {
+        display: none;
+    }
+
+    input {
+        padding: 15px;
+        color: var(--primary-gold);
+    }
+
+    .search-icon input[type="search"]::-webkit-search-cancel-button {
+        appearance: auto;
+        cursor: pointer;
+    }
+
+    .search_otr {
+        display: flex;
+    }
+
+    .search_otr button {
+        display: flex;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.1);
+        border: none;
+        outline: none;
+        padding: 8px;
+        width: 45px;
+        height: 45px;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .search_close_btn {
+        display: block;
+        position: absolute;
+        right: 3%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+        background: none;
+        border: none;
+        cursor: pointer;
+    }
+
+    .header-btm ul li:focus-within .dropdown {
+        position: static;
+    }
+
+    .header-top {
+        gap: 30px;
+    }
+
+    .hero-banner-main {
+        gap: 40px;
+    }
+
+    .hero-banner-section {
+        padding: 50px 0px;
+    }
+
+    h1,
+    .title-h1 {
+        font-size: 52px;
+        line-height: 70px;
+    }
+
+    .hero-img1 img {
+        border-radius: 60px 0px 0px 60px;
+    }
+
+    .hero-img2 img {
+        border-radius: 0px 65px 65px 0px;
+    }
+
+    .hero-banner-img-content {
+        gap: 5px;
+    }
+
+    .cmn-btn {
+        padding: 12px 24px;
+    }
+
+    .hero-banner-section::after,
+    .testimonials-hero-banner-section::after,
+    .vision-section::before {
+        height: 70px;
+    }
+
+    .about-us-section,
+    section.mission-section {
+        padding: 120px 0px 80px;
+    }
+
+    .cmn-gap {
+        gap: 25px;
+    }
+
+    .about-us-main {
+        gap: 40px;
+        flex-direction: column-reverse;
+    }
+
+    .about-us-content {
+        width: 100%;
+    }
+
+    .about-us-img-content {
+        width: 60%;
+    }
+
+    section.our-value-section,
+    .country-section {
+        padding: 70px 0px 140px;
+    }
+
+    h3,
+    .title-h3 {
+        font-size: 40px;
+    }
+
+    h5,
+    .title-h5 {
+        font-size: 26px;
+    }
+
+    .about-us-img img {
+        border-radius: 10px;
+    }
+
+    .our-value-main {
+        gap: 40px;
+        flex-direction: column;
+    }
+
+    .vision-main,
+    .country-section .about-us-main {
+        gap: 40px;
+        flex-direction: column-reverse;
+    }
+
+    .mission-img-content {
+        gap: 45px;
+    }
+
+    .pad-both,
+    .testimonials-hero-banner-section {
+        padding: 70px 0px;
+    }
+
+    section.follow-us-section {
+        padding: 60px 0px;
+    }
+
+    .foote-top {
+        gap: 50px;
+        flex-direction: column;
+    }
+
+    .footer-logo-content {
+        width: 100%;
+    }
+
+    .follow-btn a {
+        padding: 7px 24px;
+    }
+
+    button.search {
+        left: 6.5%;
+    }
+
+    .vision-section::after {
+        height: 70px;
+        top: -7%;
+    }
+
+    .vision-section .container::after {
+        left: 5%;
+        height: 10%;
+        top: -9%;
+    }
+
+    .vision-content::after {
+        top: -20%;
+    }
+
+    .vision-main::after {
+        top: -8%;
+        right: 0;
+        height: 10%;
+    }
+
+    .vision-img::after {
+        top: -16%;
+        right: 10%;
+    }
+
+    .vision-section::before {
+        bottom: -6%;
+    }
+
+    .vision-img {
+        width: 60%;
+        padding-top: 45%;
+    }
+
+    .our-placements-section::after {
+        height: 70px;
+        top: -7%;
+    }
+
+    .our-placements-section .container::after {
+        width: 8%;
+        height: 12%;
+        top: -8%;
+        left: -1%;
+    }
+
+    .our-placements-section::before {
+        height: 70px;
+        bottom: -6%;
+    }
+
+    .placement-list::after {
+        height: 13%;
+        bottom: -15%;
+    }
+
+    .policy-link a {
+        padding: 13px 18px;
+    }
+
+    .our-commitment-section .our-value-img-content {
+        padding-top: 31%;
+    }
+
+    .our-value-img-content {
+        width: 60%;
+    }
+
+    .vision-img img {
+        border-radius: 30px;
+    }
+
+    h4,
+    .title-h4 {
+        font-size: 32px;
+        line-height: 45px;
+    }
+
+    .footer-section {
+        padding: 70px 0px 24px;
+    }
+
+    .mission-img:nth-child(1) img {
+        border-radius: 70px 20px;
+    }
+
+    .mission-img:nth-child(2) img {
+        border-radius: 20px 70px;
+    }
+
+    .value-list ul li::after {
+        width: 20px;
+        height: 20px;
+        top: 5%;
+    }
+
+    .footer-main {
+        gap: 50px;
+    }
+
+    .footer-log {
+        width: 24%;
+    }
+
+    .our-placement-main::after {
+        height: 11%;
+        top: -9%;
+    }
+
+    .our-client-desc p {
+        font-size: 20px;
+        line-height: 34px;
+    }
+
+    section.north-school {
+        padding: 170px 0px 70px;
+    }
+
+    .our-client-small-img1,
+    .our-client-small-img2 {
+        width: 80px;
+        height: 80px;
+        padding: 16px;
+    }
+
+    .our-client-img-content>.our-client-img {
+        margin-bottom: 15px;
+    }
+
+    .our-client-img-content {
+        width: 54%;
+    }
+
+    h2,
+    .title-h2 {
+        font-size: 46px;
+    }
+}
+
+@media screen and (max-width: 1024px) {
+
+    /* Home Page  */
+    .container {
+        padding: 0px 35px;
+    }
+
+    .hero-banner-section {
+        padding: 40px 0px;
+    }
+
+    .hero-banner-main {
+        gap: 40px;
+        flex-direction: column;
+    }
+
+    h1,
+    .title-h1 {
+        font-size: 48px;
+        line-height: 60px;
+    }
+
+    .hero-banner-img-content {
+        width: 60%;
+        margin: 0px auto;
+    }
+
+    .hero-title {
+        width: 100%;
+    }
+
+    .hero-banner-section .container::after {
+        width: 6%;
+        height: 8%;
+        top: -5%;
+        right: 5%;
+    }
+
+    .hero-banner-section .container::before {
+        height: 6%;
+        bottom: 0%;
+    }
+
+    .hero-title::after {
+        bottom: -50%;
+        top: unset;
+        right: unset;
+        left: 20%;
+        height: 30%;
+        width: 7%;
+    }
+
+    .hero-title::before {
+        width: 4%;
+        height: 25%;
+        right: 14%;
+        bottom: -30%;
+    }
+
+    .hero-banner-main::before {
+        width: 8%;
+        height: 8%;
+        bottom: 0%;
+        left: -5%;
+    }
+
+    .hero-img2 img {
+        border-radius: 0px 80px 80px 0px;
+    }
+
+    .hero-img1 img {
+        border-radius: 75px 0px 0px 75px;
+    }
+
+    .hero-banner-section::after,
+    .testimonials-hero-banner-section::after,
+    .vision-section::before {
+        bottom: -7%;
+    }
+
+    .vision-section::before {
+        bottom: -5%;
+    }
+
+    section.our-value-section,
+    .country-section {
+        padding: 60px 0px 130px;
+    }
+
+    .about-us-section,
+    section.mission-section {
+        padding: 100px 0px 60px;
+    }
+
+    .cmn-gap {
+        gap: 20px;
+    }
+
+    .about-us-desc {
+        gap: 12px;
+    }
+
+    .pad-both,
+    .testimonials-hero-banner-section {
+        padding: 60px 0px;
+    }
+
+    h3,
+    .title-h3 {
+        font-size: 36px;
+        line-height: 50px;
+    }
+
+    .vision-section .container::after,
+    .vision-main::after,
+    .our-placements-section .container::after {
+        top: -5%;
+    }
+
+    .placement-list::before {
+        width: 50px;
+        height: 60px;
+        bottom: -60px;
+    }
+
+    .vision-content::after {
+        top: -14%;
+        left: 50%;
+    }
+
+    .vision-img::after {
+        top: -11%;
+    }
+
+    .vision-content::before {
+        width: 9%;
+    }
+
+    .value-list ul {
+        gap: 12px;
+    }
+
+    .our-placement-main::after {
+        height: 8%;
+        top: -6%;
+    }
+
+    .policy-link a {
+        font-size: 16px;
+        line-height: 20px;
+    }
+
+    h6,
+    .title-h6 {
+        font-size: 20px;
+        line-height: 28px;
+    }
+
+    .vision-main::before {
+        height: 7%;
+        bottom: -8%;
+    }
+
+    .vision-section .container::after,
+    .vision-section .container::before {
+        left: 5%;
+        height: 7%;
+    }
+
+    .our-placements-section .container::before {
+        width: 9%;
+        height: 9%;
+        bottom: -8%;
+        left: -2%;
+    }
+
+    .our-client-main {
+        flex-direction: column;
+    }
+
+    .our-client-content {
+        margin-right: 0;
+    }
+
+    .our-client-img-content {
+        width: 60%;
+    }
+
+    .our-client-main::after {
+        height: 35%;
+        top: -19%;
+    }
+
+    section.north-school {
+        padding: 140px 0px 60px;
+    }
+
+    .north-school-main {
+        gap: 35px;
+    }
+
+    .school-card {
+        grid-column: 1 !important;
+    }
+
+    .school-info {
+        gap: 20px;
+        grid-template-columns: repeat(1, auto);
+    }
+}
+
+@media screen and (max-width: 900px) {
+
+    /* Home Page  */
+    .header-btm>ul {
+        gap: 8px;
+    }
+
+    h1,
+    .title-h1 {
+        font-size: 44px;
+    }
+
+    .hero-banner-section {
+        padding: 30px 0px;
+    }
+
+    .hero-banner-main::after {
+        top: -2%;
+        height: 7%;
+        left: -5%;
+    }
+
+    .about-us-section,
+    section.mission-section {
+        padding: 80px 0px 50px;
+    }
+
+    .pad-both,
+    .testimonials-hero-banner-section {
+        padding: 50px 0px;
+    }
+
+    .about-us-main,
+    .our-value-main,
+    .country-section .about-us-main {
+        gap: 30px;
+    }
+
+    .value-list ul li,
+    .equality-section p,
+    .country-section .about-us-main p,
+    .our-commitment-section .about-us-desc p {
+        font-size: 18px;
+        line-height: 28px;
+    }
+
+    .value-list ul li {
+        padding-left: 26px;
+    }
+
+    h3,
+    .title-h3 {
+        font-size: 32px;
+        line-height: 45px;
+    }
+
+    p,
+    .qoutes-para p {
+        font-size: 16px;
+        line-height: 24px;
+    }
+
+    .foote-top {
+        gap: 40px;
+    }
+
+    .footer-link ul>li>a,
+    .mail a,
+    .copyright-title p,
+    .country-link a {
+        font-size: 16px;
+        line-height: 18px;
+    }
+
+    .link-desc p {
+        font-size: 14px;
+        line-height: 18px;
+    }
+
+    .copy-right-section {
+        padding-top: 18px;
+    }
+
+    .small-h6,
+    .footer-link>a {
+        font-size: 18px;
+        line-height: 20px;
+    }
+
+    .contact-desc,
+    .footer-link ul,
+    .navbar-right {
+        gap: 10px;
+    }
+
+    .search-icon {
+        left: -35%;
+    }
+
+    input {
+        padding: 12px;
+    }
+
+    .header-top {
+        gap: 20px;
+    }
+
+    .header-logo {
+        width: 28%;
+    }
+
+    section.our-value-section,
+    .country-section {
+        padding: 50px 0px 110px;
+    }
+
+    .mission-btm {
+        gap: 20px;
+    }
+
+    .mission-img-content {
+        gap: 35px;
+    }
+
+    .mission-img:nth-child(2) img {
+        border-radius: 10px 50px;
+    }
+
+    .mission-img:nth-child(1) img {
+        border-radius: 50px 10px;
+    }
+
+    .about-us-img-content,
+    .our-value-img-content,
+    .hero-banner-img-content {
+        width: 75%;
+    }
+
+    .vision-img {
+        width: 75%;
+        padding-top: 55%;
+    }
+
+    .our-commitment-section .our-value-img-content {
+        padding-top: 40%;
+    }
+
+    .our-placement-title h3::after {
+        top: -30%;
+        width: 30px;
+        height: 34px;
+    }
+
+    .hero-banner-img-content {
+        gap: 0px;
+    }
+
+    .placement-list::before {
+        width: 35px;
+        height: 35px;
+        bottom: -25px;
+    }
+
+    .vision-img::before {
+        width: 11%;
+        height: 14%;
+        bottom: -14%;
+    }
+
+    .hero-img1 img {
+        border-radius: 75px 0px 0px 75px;
+    }
+
+    .hero-img1 {
+        padding: 6px 0px 6px 8px;
+    }
+
+    .hero-img2 img {
+        border-radius: 0px 80px 80px 0px;
+    }
+
+    .cmn-gap {
+        gap: 15px;
+    }
+
+    section.follow-us-section {
+        padding: 40px 0px;
+    }
+
+    .hero-banner-section .container::after {
+        width: 7%;
+        top: -3%;
+        right: 8%;
+    }
+
+    .footer-section {
+        padding: 50px 0px 14px;
+    }
+
+    .footer-main {
+        gap: 40px;
+    }
+
+    .footer-log {
+        width: 30%;
+    }
+
+    .our-client-main::before {
+        height: 20%;
+        bottom: -19%;
+    }
+
+    .our-client-img-content {
+        width: 80%;
+    }
+
+    .our-client-main::after {
+        height: 20%;
+        top: -10%;
+        width: 13%;
+    }
+
+    h2,
+    .title-h2 {
+        font-size: 42px;
+        line-height: 55px;
+    }
+
+    .school-desc p,
+    .leadership-desc p {
+        font-size: 18px;
+        line-height: 28px;
+    }
+
+    section.north-school {
+        padding: 115px 0px 50px;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    /* Home Page  */
+
+    .container {
+        padding: 0px 30px;
+    }
+
+    .header-main {
+        padding: 18px 0px 10px;
+    }
+
+    .hero-banner-main::after {
+        top: -4%;
+        left: -5%;
+        height: 6%;
+    }
+
+    .hero-banner-section .container::after {
+        width: 8%;
+        height: 9%;
+        top: -3%;
+        right: 4%;
+    }
+
+    .hero-banner-section::after,
+    .testimonials-hero-banner-section::after,
+    .vision-section::before,
+    .our-placements-section::after {
+        height: 50px;
+    }
+
+    .our-placements-section::before {
+        height: 50px;
+        bottom: -4%;
+    }
+
+    .hero-banner-main {
+        gap: 30px;
+    }
+
+    .hero-img2 img {
+        border-radius: 0px 60px 60px 0px;
+    }
+
+    .hero-img1 img {
+        border-radius: 55px 0px 0px 55px;
+    }
+
+    .vision-content::after {
+        top: -10%;
+        width: 6%;
+        height: 18%;
+    }
+
+    .vision-content::before {
+        bottom: -18%;
+        width: 12%;
+        height: 18%;
+    }
+
+    .vision-section .container::before {
+        left: 6%;
+        width: 6.589%;
+        height: 6%;
+    }
+
+    .vision-main::before {
+        width: 8%;
+        height: 8%;
+        bottom: -7%;
+    }
+
+    section.our-value-section,
+    .country-section {
+        padding: 40px 0px 85px;
+    }
+
+    .vision-section::after,
+    .our-placements-section::after {
+        height: 50px;
+        top: -5%;
+    }
+
+    .vision-section::before {
+        bottom: -5%;
+    }
+
+    .mission-img-content {
+        gap: 20px;
+    }
+
+    .img-box1,
+    .about-us-img-content {
+        gap: 15px;
+    }
+
+    .footer-section {
+        padding: 40px 0px 14px;
+    }
+
+    .footer-link,
+    .contact-info {
+        width: 100%;
+    }
+
+    .footer-right {
+        gap: 35px;
+        flex-direction: column;
+    }
+
+    h1,
+    .title-h1 {
+        font-size: 34px;
+        line-height: 45px;
+    }
+
+    h3,
+    .title-h3 {
+        font-size: 28px;
+        line-height: 34px;
+    }
+
+    .our-client-desc p {
+        font-size: 18px;
+        line-height: 30px;
+    }
+
+    .our-client-content {
+        gap: 10px;
+    }
+
+    .our-client-img-content {
+        width: 100%;
+    }
+
+    .our-client-small-img1,
+    .our-client-small-img2 {
+        width: 70px;
+        height: 70px;
+        padding: 14px;
+        right: -25px;
+    }
+
+    .our-client-small-img1 {
+        left: -35px;
+    }
+
+    .logo-desc p {
+        font-size: 14px;
+    }
+}
+
+@media screen and (max-width: 600px) {
+
+    /* Home Page  */
+    .container {
+        padding: 0px 20px;
+    }
+
+    .cmn-btn {
+        padding: 10px 18px;
+        font-size: 14px;
+        line-height: 16px;
+    }
+
+    .search_otr button {
+        width: 38px;
+        height: 38px;
+    }
+
+    .about-us-section,
+    section.mission-section {
+        padding: 65px 0px 40px;
+    }
+
+    .about-us-img-content,
+    .our-value-img-content,
+    .hero-banner-img-content {
+        width: 100%;
+    }
+
+    .our-commitment-section .our-value-img-content {
+        padding-top: 55%;
+    }
+
+    h1,
+    .title-h1 {
+        font-size: 32px;
+        line-height: 40px;
+    }
+
+    .hero-banner-main::before {
+        height: 7%;
+        bottom: -3%;
+    }
+
+    .hero-banner-section::after,
+    .testimonials-hero-banner-section::after,
+    .vision-section::before {
+        bottom: -4%;
+    }
+
+    .hero-banner-section .container::after {
+        width: 7.5%;
+        height: 6%;
+    }
+
+    .value-list ul li,
+    .equality-section p,
+    .country-section .about-us-main p,
+    .our-commitment-section .about-us-desc p {
+        font-size: 16px;
+        line-height: 24px;
+    }
+
+    .value-list ul li::after {
+        width: 16px;
+        height: 16px;
+        top: 2%;
+    }
+
+    .value-list ul li {
+        padding-left: 20px;
+    }
+
+    .pad-both,
+    .testimonials-hero-banner-section {
+        padding: 40px 0px;
+    }
+
+    .vision-img {
+        width: 100%;
+        padding-top: 73%;
+    }
+
+    .mission-img {
+        width: 100%;
+        padding-top: 65%;
+    }
+
+    .mission-img-content {
+        flex-direction: column;
+    }
+
+    .country-link a {
+        font-size: 14px;
+        line-height: 16px;
+    }
+
+    h6,
+    .title-h6 {
+        font-size: 18px;
+        line-height: 24px;
+    }
+
+    section.follow-us-section {
+        padding: 30px 0px;
+    }
+
+    h3,
+    .title-h3 {
+        font-size: 24px;
+        line-height: 30px;
+    }
+
+    .vision-section .container::after,
+    .vision-main::after,
+    .our-placements-section .container::after {
+        top: -3%;
+        height: 6%;
+    }
+
+    .our-placement-title h3::after {
+        width: 20px;
+        height: 24px;
+    }
+
+    .our-placement-main::after {
+        height: 5%;
+        top: -4%;
+    }
+
+    .placement-list::before {
+        width: 35px;
+        height: 35px;
+        bottom: -30px;
+    }
+
+    .copy-right-section {
+        padding-top: 12px;
+    }
+
+    .footer-logo-content {
+        gap: 10PX;
+    }
+
+    .foote-top {
+        gap: 30px;
+    }
+
+    .footer-main {
+        gap: 30px;
+    }
+
+    .header-logo {
+        width: 36%;
+    }
+
+    .dropdown li {
+        padding: 6px;
+    }
+
+    .hero-banner-section .container::before {
+        display: none;
+    }
+
+    .vision-content::before {
+        bottom: -13%;
+        width: 9%;
+        height: 13%;
+    }
+
+    .vision-main::before,
+    .our-placement-main::before {
+        height: 6%;
+    }
+
+    .placement-list::after {
+        height: 6%;
+        bottom: -6%;
+    }
+
+    .our-placements-section .container::before {
+        height: 6%;
+        bottom: -4%;
+    }
+
+    .copy-right-section {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .our-client-img-box,
+    .our-client-img-content>.our-client-img {
+        width: 85%;
+    }
+
+    .our-client-img-content {
+        flex-direction: column-reverse;
+        align-items: center;
+    }
+
+    .north-school-main {
+        gap: 20px;
+    }
+
+    section.north-school {
+        padding: 100px 0px 40px;
+    }
+
+    .footer-log {
+        width: 40%;
+    }
+
+    h2,
+    .title-h2 {
+        font-size: 38px;
+        line-height: 46px;
+    }
+}
+
+@media screen and (max-width: 479px) {
+
+    /* Home Page  */
+    .contact-info {
+        grid-template-columns: repeat(1, 100%);
+    }
+
+
+    .policy-link a {
+        font-size: 14px;
+        line-height: 18px;
+        padding: 10px 12px;
+    }
+
+    .policy-link a {
+        font-size: 13px;
+        line-height: 14px;
+        padding: 8px 10px;
+    }
+
+    .about-us-desc {
+        gap: 8px;
+    }
+
+    .cmn-gap {
+        gap: 10px;
+    }
+
+    .img-box1,
+    .about-us-img-content {
+        gap: 10px;
+    }
+
+    .about-us-section,
+    section.mission-section {
+        padding: 55px 0px 40px;
+    }
+
+    .our-placement-main::after {
+        height: 3%;
+        top: -2%;
+    }
+
+    section.our-value-section,
+    .country-section {
+        padding: 30px 0px 70px;
+    }
+
+    .hero-banner-section {
+        padding: 20px 0px;
+    }
+
+    .hero-img2 img {
+        border-radius: 0px 50px 50px 0px;
+    }
+
+    .hero-img1 img {
+        border-radius: 40px 0px 0px 40px;
+    }
+
+    .vision-section::before {
+        bottom: -5%;
+    }
+
+    .copy-right-section {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .vision-img::after {
+        top: -15%;
+    }
+
+    .links-img1 a {
+        width: 65%;
+    }
+
+    .links-img2 a {
+        width: 55%;
+    }
+
+    h2,
+    .title-h2 {
+        font-size: 32px;
+        line-height: 40px;
+    }
+
+    section.north-school {
+        padding: 80px 0px 40px;
+    }
+
+}
+
+@media screen and (max-width: 374px) {}
